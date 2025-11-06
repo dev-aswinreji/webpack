@@ -2,7 +2,7 @@
   "name": "webpack-course",
   "version": "1.0.0",
   "description": "Building webpacks from scratch for better understanding how the things work",
-  "main": "server.js",
+  "main": "src/server.js",
   "repository": "https://github.com/dev-aswireji/webpack-course",
   "author": "Aswin Reji <aswinreji.004@gmail.com>",
   "license": "MIT"
